@@ -7,7 +7,7 @@ Created by
 -  Francesco Caracciolo
 -  Marco Leonardi
 
-The code is contained inside of the notebooks in [Requirements](https://github.com/FrancescoCaracciolo/OLAProject/tree/main/Requirements)
+The code is contained inside of the notebooks in [Requirements](https://github.com/FrancescoCaracciolo/OLAProject2026/tree/main/Requirements)
 
 *High-level description of the project:*
 
